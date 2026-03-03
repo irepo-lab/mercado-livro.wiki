@@ -1,5 +1,3 @@
-# 🚀 Bem-vindo ao Mercado Livro Lab
-
 Este é o repositório central da nossa organização. Aqui documentamos nossas decisões técnicas e processos.
 
 #### 📌 Documentação Interna - Backend
